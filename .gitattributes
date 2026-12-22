@@ -1,0 +1,2 @@
+# Keep the built pages byte-for-byte (no line-ending changes).
+*.html -text linguist-generated
